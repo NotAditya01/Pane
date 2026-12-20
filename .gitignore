@@ -1,0 +1,18 @@
+target/
+test_snapshots/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.DS_Store
+
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local AI & design tooling
+.gemini/
+.impeccable/
+DESIGN.md
+PRODUCT.md

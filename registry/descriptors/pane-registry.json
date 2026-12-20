@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "wasm_hashes": [
+    "3a9c0106f473d3e28e9d64a18ab73141fcc3862d673b75ee7067ef8696d7ff3d"
+  ],
+  "functions": {
+    "register": {
+      "intent": "Attest contract descriptor",
+      "auth": ["curator"],
+      "fields": [
+        {
+          "path": ["curator"],
+          "label": "Curator"
+        },
+        {
+          "path": ["wasm_hash"],
+          "label": "Target Wasm hash"
+        },
+        {
+          "path": ["descriptor_sha256"],
+          "label": "Descriptor SHA-256"
+        },
+        {
+          "path": ["uri"],
+          "label": "Descriptor URI"
+        }
+      ]
+    },
+    "revoke": {
+      "intent": "Revoke descriptor attestation",
+      "auth": ["curator"],
+      "fields": [
+        {
+          "path": ["curator"],
+          "label": "Curator"
+        },
+        {
+          "path": ["wasm_hash"],
+          "label": "Target Wasm hash"
+        }
+      ]
+    }
+  },
+  "x_pane_meta": {
+    "name": "Pane Attestation Registry",
+    "wasm_hash_status": "local_build_m1_release_wasm",
+    "notes": "SHA-256 computed from target/wasm32v1-none/release/pane_registry.wasm."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "wasm_hashes": [
+    "38c42f5476192aabe5ae14aa773231a6e08c013ce4683aa387f2dc9e69376474"
+  ],
+  "functions": {
+    "fund_escrow": {
+      "intent": "Fund escrow",
+      "auth": ["signer"],
+      "fields": [
+        {
+          "path": ["amount"],
+          "label": "Deposit amount",
+          "format": "amount",
+          "token": { "path": ["expected_escrow", "trustline", "address"] }
+        },
+        {
+          "path": ["signer"],
+          "label": "Funder"
+        },
+        {
+          "path": ["expected_escrow", "engagement_id"],
+          "label": "Engagement ID"
+        },
+        {
+          "path": ["expected_escrow", "roles", "receiver"],
+          "label": "Recipient"
+        }
+      ]
+    },
+    "release_funds": {
+      "intent": "Release escrow funds",
+      "auth": ["release_signer"],
+      "fields": [
+        {
+          "path": ["release_signer"],
+          "label": "Release signer"
+        },
+        {
+          "path": ["trustless_work_address"],
+          "label": "Trustless Work address"
+        }
+      ]
+    },
+    "approve_milestone": {
+      "intent": "Approve escrow milestone",
+      "auth": ["approver"],
+      "fields": [
+        {
+          "path": ["approver"],
+          "label": "Approver"
+        },
+        {
+          "path": ["milestone_index"],
+          "label": "Milestone index"
+        }
+      ]
+    },
+    "dispute_escrow": {
+      "intent": "Dispute escrow",
+      "auth": ["signer"],
+      "fields": [
+        {
+          "path": ["signer"],
+          "label": "Disputing signer"
+        }
+      ]
+    }
+  },
+  "x_pane_meta": {
+    "name": "Trustless Work Single-Release Escrow (Testnet)",
+    "wasm_hash_status": "verified_testnet_live_lookup",
+    "notes": "Verified via read-only Soroban Testnet RPC against Trustless Work escrow contract CDHAZ2RTE2MDHYQQ7NATF5IVKIFVGLX6FHJ66OPK6MUXBSTRRXFXJ6QB."
+  }
+}
