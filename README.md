@@ -2,7 +2,7 @@
 
 Clear signing and on-chain descriptor attestation for Stellar Soroban transactions.
 
-**Live demo:** [pane-delta.vercel.app](https://pane-delta.vercel.app/) | **Testnet registry:** [`CATC3H…EV3H`](https://stellar.expert/explorer/testnet/contract/CATC3HMRCK7ZBC5QI37DYSLG4EPXKQKKATE2KJUUSZ5KBOCJNSAIEV3H) | **Proof log:** [docs/testnet-proof.md](docs/testnet-proof.md)
+**Live demo:** [pane-delta.vercel.app](https://pane-delta.vercel.app/) | **Demo video:** [Watch on YouTube (1:55)](https://youtu.be/FSbIl_PxZPU) | **Testnet registry:** [`CATC3H…EV3H`](https://stellar.expert/explorer/testnet/contract/CATC3HMRCK7ZBC5QI37DYSLG4EPXKQKKATE2KJUUSZ5KBOCJNSAIEV3H) | **Proof log:** [docs/testnet-proof.md](docs/testnet-proof.md)
 
 ---
 
